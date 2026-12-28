@@ -7,9 +7,6 @@ on:
       - main
     paths:
       - "dataset/train.csv"
-      - "src/train_model.py"
-      - "requirements.txt"
-      - ".github/workflows/train-model.yml"
 
 permissions:
   contents: write
